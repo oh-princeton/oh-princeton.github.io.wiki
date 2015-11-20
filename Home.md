@@ -6,11 +6,11 @@
 
 **11:00 am - 12:00 pm**: [Introduction to Open Source Communications Tools](https://openhatch.org/wiki/OSCTC_Resources#Open_Source_Communication_Tools)
 
-**12:00 pm - 12:45 pm**: [Git Mini Projects](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students)
+**12:00 pm - 12:45 pm**: [Career Panel](https://openhatch.org/wiki/OSCTC_Resources#Career_Panel)
 
 **12:45 pm - 1:30 pm**: Lunch
 
-**1:30 pm - 2:30 pm**: [Career Panel](https://openhatch.org/wiki/OSCTC_Resources#Career_Panel) (Optional)
+**1:30 pm - 2:30 pm**: [Git Mini Projects](https://openhatch.org/wiki/Open_Source_Comes_to_Campus/Practicing_Git/Students)  (Optional)
 
 **1:30 pm - 4:45 pm**: [Contributions Workshop](https://openhatch.org/wiki/OSCTC_Resources#Contributions_Workshop)
 
