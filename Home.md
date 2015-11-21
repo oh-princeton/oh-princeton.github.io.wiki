@@ -23,3 +23,6 @@
 [No December Bug](http://bit.ly/no-december)
 
 [Can't Print Bug](http://bit.ly/cant-print)
+
+## Git Talk
+[Git Talk](https://docs.google.com/a/princeton.edu/presentation/d/1Q4AfPryrnL13AVidYTovpZSbq0cB_0qIT67AaML05Cw/edit?usp=sharing)
